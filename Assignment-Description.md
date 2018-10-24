@@ -23,3 +23,9 @@ The documentation should contain all information necessary for another developer
 Furthermore, the GitHub ticketing systems should be used to create a plan of the development and the tickets should be distributed evenly between the group members.
 
 For the final submission, you will need to create a release of your projects and each member of the group should submit a link to both the client and server repositories. 
+
+**Project characteristics**
+
+    On-line multiplayer board game or another client-server application
+    Has a lobby where games can be organised (eg. created, closed, joined and started)
+    Client-server architecture that supports at least 3 clients
