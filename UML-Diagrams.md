@@ -1,11 +1,11 @@
 ### USE CASE DIAGRAM
 
-Noget tekst her og der
+![](https://i.imgur.com/h2jaend.jpg)
 
 ### FLOWCHART
 
 Since ancient times <br />
-halløj
+![](https://i.imgur.com/oaeN5qV.png)
 
 ### CLASS DIAGRAM
 
