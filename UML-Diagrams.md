@@ -8,7 +8,7 @@ and options such as show score and starting the game.
 
 ### FLOWCHART
 
-Since ancient times <br />
+This flowchart shows the process of a theorectical game from its inception to its end. <br />
 
 ![](https://i.imgur.com/oaeN5qV.png)
 
