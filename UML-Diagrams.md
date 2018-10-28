@@ -16,6 +16,21 @@ Since ancient times <br />
 
 Sup y'all
 
-### SEQUENCE DIAGRAM
+### SEQUENCE DIAGRAMS
 
-Kastanjer er bygget som et slips, change my mind
+Sequence diagram 1 <br />
+
+![](https://i.imgur.com/tk04e3m.jpg)
+
+Sequence diagram 2 <br />
+
+![](https://i.imgur.com/MPFpQm8.jpg)
+
+Sequence diagram 3 <br />
+
+![](https://i.imgur.com/X77CAu7.png)
+
+Sequence diagram 4 <br />
+
+![](https://i.imgur.com/mDmwh1Z.jpg)
+
