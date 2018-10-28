@@ -20,15 +20,15 @@ Sup y'all
 
 Sequence diagram 1 <br />
 
-![](https://i.imgur.com/tk04e3m.jpg)
+![](https://i.imgur.com/lcLVwvN.jpg)
 
 Sequence diagram 2 <br />
 
-![](https://i.imgur.com/MPFpQm8.jpg)
+![](https://i.imgur.com/lcLVwvN.jpg)
 
 Sequence diagram 3 <br />
 
-![](https://i.imgur.com/X77CAu7.png)
+![](https://i.imgur.com/P1usboy.jpg)
 
 Sequence diagram 4 <br />
 
